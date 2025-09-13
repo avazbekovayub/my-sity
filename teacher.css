@@ -1,0 +1,33 @@
+.box{
+    /* width: 650px;
+    height: 600px; */
+    /* border: 2px black solid; */
+}
+.box1{
+    margin: 0px 0px;
+    border: 2px orange solid;
+    background-color: orange;
+}
+.box2{
+    border: 2px black solid;
+    color: white;
+    background-color: black;
+}
+.block{
+    display: flex;
+    width: 650px;
+    height: 450px;
+    /* border: 2px red solid; */
+}
+ .block1 img{
+    width: 650px;
+    height: 3540px;
+} 
+.block2 {
+    margin: ;
+    width: 50px;
+    height: 0px;  
+} 
+/* .block3 img{
+   margin: 500px 600px;
+} */
